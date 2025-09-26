@@ -58,6 +58,4 @@ Follow TDD workflow: **write a failing test → implement feature → make it pa
 - Generated **starter code** for Express routes, Mongoose models, and React components.  
 - Created **test suites first** (Jest + Supertest, Vitest + RTL) to enforce TDD.  
 - Wrote the initial **GitHub Actions workflow** for automated testing.  
-- Setup steps.  
-
-> ⚠️ While AI helped bootstrap the repo, the expectation is that developers continue extending, reviewing, and refining features/tests in real TDD cycles.
+- Setup steps. 
